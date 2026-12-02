@@ -1,4 +1,4 @@
-# LaissezFaire
+# ~~LaissezFaire~~ is being remade! Fuck JSON! Serverside development stinks!
 Saving the builder playstyle with the Free Market.
 
 Laissez Faire aims to make villagers once more useful with overhauled trades and employment mechanics.
